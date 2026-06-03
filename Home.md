@@ -1,1 +1,1 @@
-Welcome to the inventorix wiki!
+Welcome to the inventorix wiki!!
